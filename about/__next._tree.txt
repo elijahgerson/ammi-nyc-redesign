@@ -1,9 +1,9 @@
-:HL["/ammi-nyc-redesign/_next/static/chunks/2k75hvdwxrnr5.css","style"]
-:HL["/ammi-nyc-redesign/_next/static/media/3679aa72a9b9035f-s.p.0h6ig86gwutp4.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/ammi-nyc-redesign/_next/static/chunks/0_5f0-u218emw.css","style"]
 :HL["/ammi-nyc-redesign/_next/static/media/3954ece582fc82f9-s.p.0_8sbphye4ph1.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/ammi-nyc-redesign/_next/static/media/77325a6a4c36b5c4-s.p.201ddt4no241u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/ammi-nyc-redesign/_next/static/media/c6a5c2fdc12da45c-s.p.17-aodiw50953.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/ammi-nyc-redesign/_next/static/media/caveat_subset-s.p.14_5sfldg52sl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"about","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"(site)","h":64,"c":"$Q2"}]]
-0:{"b":"RJuiRqGsVTo6Tz87O1emH","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"5X9gkZdyNpcLLsu4J_7Cy","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
